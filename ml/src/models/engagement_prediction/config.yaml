@@ -1,0 +1,18 @@
+model_name: engagement_prediction
+status: scaffold_only
+task_type: regression
+candidate_algorithms:
+  - RandomForestRegressor
+  - XGBoost
+  - LightGBM
+data:
+  input_dir: data/processed/engagement
+  target_column: engagement_rate_pct # Unverified placeholder pending EDA and target validation
+split:
+  strategy: time_based
+  validation_size: 0.15
+  test_size: 0.15
+artifacts:
+  model_dir: ml/artifacts/models/engagement_prediction
+  metrics_dir: ml/artifacts/metrics/engagement_prediction
+  reports_dir: ml/artifacts/reports/engagement_prediction

@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * CreatorMitra Design System Tokens (DD-001)
+ * Light Mode is the sole active MVP theme.
+ * Semantic CSS variables are structured to support future Dark Mode overrides
+ * without component refactoring.
+ */
+:root {
+  --cm-bg-canvas: #ffffff;
+  --cm-bg-surface: #f8fafc;
+  --cm-bg-muted: #f1f5f9;
+  --cm-bg-card: #ffffff;
+  --cm-border-subtle: #e2e8f0;
+
+  --cm-text-primary: #0f172a;
+  --cm-text-secondary: #475569;
+  --cm-text-muted: #64748b;
+
+  --cm-brand-purple: #833ab4;
+  --cm-brand-pink: #e1306c;
+  --cm-brand-orange: #f77737;
+  --cm-brand-blue: #405de6;
+  --cm-gradient-brand: linear-gradient(135deg, #833ab4 0%, #c81e5a 60%, #c2410c 100%);
+  --cm-gradient-accent: linear-gradient(135deg, #833ab4 0%, #e1306c 50%, #f77737 100%);
+}
+
+html,
+body {
+  background-color: var(--cm-bg-canvas);
+  color: var(--cm-text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-geist), var(--font-inter), system-ui, sans-serif;
+}
+
+/* Accessible focus ring for keyboard navigation (AC-UX-04) */
+:focus-visible {
+  outline: 2px solid var(--cm-brand-blue);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 50;
+  background-color: var(--cm-bg-canvas);
+  color: var(--cm-text-primary);
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--cm-brand-blue);
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

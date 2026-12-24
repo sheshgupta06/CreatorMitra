@@ -1,0 +1,13 @@
+model_name: creator_segmentation
+status: scaffold_only
+task_type: clustering
+candidate_algorithms:
+  - KMeans
+  - DBSCAN
+data:
+  input_dir: data/processed/influencers
+  feature_columns: [] # To be selected after influencer EDA and missing-value audit
+artifacts:
+  model_dir: ml/artifacts/models/creator_segmentation
+  metrics_dir: ml/artifacts/metrics/creator_segmentation
+  reports_dir: ml/artifacts/reports/creator_segmentation

@@ -1,0 +1,19 @@
+model_name: niche_classification
+status: scaffold_only
+task_type: classification
+candidate_algorithms:
+  - LogisticRegression
+  - LinearSVC
+  - BERT
+data:
+  input_dir: data/processed/reels
+  text_column: caption
+  label_column: niche # Unverified label quality pending EDA
+split:
+  strategy: stratified_or_time_based
+  validation_size: 0.15
+  test_size: 0.15
+artifacts:
+  model_dir: ml/artifacts/models/niche_classification
+  metrics_dir: ml/artifacts/metrics/niche_classification
+  reports_dir: ml/artifacts/reports/niche_classification
